@@ -1,0 +1,6 @@
+fastapi
+uvicorn[standard]
+asyncpg
+pyjwt
+httpx
+python-dotenv
